@@ -39,4 +39,5 @@ for _ in range(int(input())):
 for q in range(1,51):
       print(q,":",solve(q),solve2(q))
 
-      
+def testFunct():
+      print("Hello World")
